@@ -1,6 +1,6 @@
 ---
 name: linkedin-profile-optimizer
-description: Rewrite the parts of a LinkedIn profile that decide whether people follow, hire or reply: About section, Featured items, banner copy and experience bullets. Use when the user asks for LinkedIn profile optimization, a LinkedIn summary or About section, a summary generator, experience bullets, banner text, or a LinkedIn profile review.
+description: "Rewrite the parts of a LinkedIn profile that decide whether people follow, hire or reply: About section, Featured items, banner copy and experience bullets. Use when the user asks for LinkedIn profile optimization, a LinkedIn summary or About section, a summary generator, experience bullets, banner text, or a LinkedIn profile review."
 metadata:
   author: PostOnce
   version: "0.1.0"

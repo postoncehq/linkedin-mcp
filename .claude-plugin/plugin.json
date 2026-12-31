@@ -1,6 +1,6 @@
 {
-  "name": "linkedin-mcp",
-  "version": "0.1.0",
+  "name": "postonce-linkedin",
+  "version": "0.1.1",
   "description": "LinkedIn MCP server and skills: write, publish and schedule LinkedIn posts, images and video on your profile or company page through LinkedIn's official API, via PostOnce.",
   "author": {
     "name": "PostOnce",
@@ -17,7 +17,7 @@
     "postonce"
   ],
   "icon": "./.claude-plugin/icon.png",
-  "displayName": "LinkedIn MCP",
+  "displayName": "PostOnce for LinkedIn",
   "privacyPolicyUrl": "https://postonce.to/privacy-policy",
   "termsOfServiceUrl": "https://postonce.to/tos",
   "supportUrl": "https://postonce.to/contact",

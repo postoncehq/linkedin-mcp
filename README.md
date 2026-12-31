@@ -44,6 +44,18 @@ Full setup guide with examples: [postonce.to/mcp/linkedin](https://postonce.to/m
 
 Not supported: reading your feed, searching people, sending messages or connection requests, and LinkedIn document (PDF) posts. This server publishes; it doesn't browse LinkedIn for you.
 
+## What the server's tools can do
+
+This plugin is made by [PostOnce](https://postonce.to?utm_source=github&utm_campaign=linkedin-mcp), not by LinkedIn. The PostOnce MCP server it connects to (`https://postonce.to/mcp`) has tools that publish, change and delete things in your name. Your agent uses them only when you ask:
+
+- **Publish and schedule:** `create_post` publishes a post now, or at a time you set, on the social accounts you choose. It can also publish follow-up comments under that post, such as a first comment with your link. `publish_post` publishes an already scheduled post right away.
+- **Change or cancel:** `update_post` changes a scheduled post before it goes out. `cancel_post` cancels a scheduled post, and any follow-up comments that haven't gone out yet.
+- **Save drafts and upload media:** `create_draft` saves a draft without publishing it, and `update_draft` edits, archives or restores it. `create_upload_url` creates a link for uploading a photo or video; uploaded files get a public URL so the platforms can fetch them.
+- **Automate:** `create_workflow` sets up automatic crossposting, so new posts on one account are published to the others without asking each time. `update_workflow` changes, pauses or restarts it. `delete_workflow` deletes it, along with any posts it had queued.
+- **Change access:** `connect_account` gives you a link to connect a social account, which you approve in your own browser. `delete_account` disconnects a social account from PostOnce and clears its saved sign-in. Posts already published stay on the platform.
+
+The other tools only read: accounts, brands, posts, drafts, media, workflows and analytics. The server can't send direct messages, make payments, or edit or delete posts that are already live on a platform.
+
 ## Setup (about a minute)
 
 You need a [PostOnce account](https://postonce.to?utm_source=github&utm_campaign=linkedin-mcp) (free for 7 days, no card) with your LinkedIn profile or page connected.
@@ -106,7 +118,7 @@ The skills and this repo are free and MIT-licensed. Publishing runs through a Po
 
 ## Data and privacy
 
-- The posts, captions and media you ask your agent to publish are sent to PostOnce and on to the platforms you choose. Nothing is published without a request from you.
+- The posts, captions and media you ask your agent to publish are sent to PostOnce and on to the platforms you choose. Nothing is published unless you ask for it, or you set up a workflow that crossposts automatically.
 - Media files you upload go straight to PostOnce's file storage through a short-lived signed upload link, then publish from there. Uploaded media is publicly reachable so the platforms can fetch it.
 - PostOnce stores your posts, media and connected account names so it can schedule them and show your publishing history. You can disconnect accounts and revoke access at any time in [PostOnce preferences](https://postonce.to/dashboard/preferences?utm_source=github&utm_campaign=linkedin-mcp).
 - The skills themselves run in your agent and send nothing anywhere else.

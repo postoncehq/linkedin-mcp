@@ -28,7 +28,7 @@ Plan a realistic run of LinkedIn posts, draft each one fully, and schedule the s
 | Multi-image post | 2–20 images | Lists and step-by-steps. Use `linkedin-image-carousel`. |
 | Video | 1 video, up to 30 minutes | Short clips work best for most posts. |
 
-Not possible through this server: document (PDF) posts, polls, articles, newsletters and first comments. If the plan needs a link in the first comment, note it for the user to add after the post goes live.
+Not possible through this server: document (PDF) posts, polls, articles and newsletters. If the plan needs a link in the first comment, pass it in `comments` on `create_post`; PostOnce publishes it right after the post.
 
 ## Rules
 

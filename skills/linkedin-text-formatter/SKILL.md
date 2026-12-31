@@ -1,6 +1,6 @@
 ---
 name: linkedin-text-formatter
-description: Format a LinkedIn post so it's easy to read in the feed: line breaks, bullets, optional Unicode bold and italic, and a check that the hook lands before "see more". Use when the user asks for a LinkedIn text formatter, LinkedIn post formatter, bold or italic text on LinkedIn, or to clean up the formatting of a post before publishing it with the PostOnce LinkedIn MCP.
+description: "Format a LinkedIn post so it's easy to read in the feed: line breaks, bullets, optional Unicode bold and italic, and a check that the hook lands before \"see more\". Use when the user asks for a LinkedIn text formatter, LinkedIn post formatter, bold or italic text on LinkedIn, or to clean up the formatting of a post before publishing it with the PostOnce LinkedIn MCP."
 metadata:
   author: PostOnce
   version: "0.1.0"
@@ -45,7 +45,7 @@ If used: at most a few words per post (a section label or one key phrase), never
 
 - Hard limit: 3,000 characters. Text over it is cut off when published, not rejected. Count before publishing.
 - 0–3 hashtags, at the end.
-- Links in the body tend to reduce reach; suggest the first comment unless the user wants the link in the post. This server can't post the comment for them.
+- Links in the body tend to reduce reach; suggest the first comment unless the user wants the link in the post. `create_post` can publish that comment too: pass it in `comments`.
 - Keep mentions as plain names; this server doesn't create @mention tags.
 
 ## Output
